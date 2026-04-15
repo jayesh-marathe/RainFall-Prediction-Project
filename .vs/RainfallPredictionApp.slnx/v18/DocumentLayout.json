@@ -1,0 +1,271 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\RainfallPredictionApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0CEB7BFD-0AC0-A309-2F35-817772D6EA8A}|RainfallPredictionApp\\RainfallPredictionApp.csproj|c:\\production_cmp\\production_cmp_sychronise_process\\backup_code\\rainfallpredictionapp\\rainfallpredictionapp\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0CEB7BFD-0AC0-A309-2F35-817772D6EA8A}|RainfallPredictionApp\\RainfallPredictionApp.csproj|solutionrelative:rainfallpredictionapp\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CEB7BFD-0AC0-A309-2F35-817772D6EA8A}|RainfallPredictionApp\\RainfallPredictionApp.csproj|c:\\production_cmp\\production_cmp_sychronise_process\\backup_code\\rainfallpredictionapp\\rainfallpredictionapp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0CEB7BFD-0AC0-A309-2F35-817772D6EA8A}|RainfallPredictionApp\\RainfallPredictionApp.csproj|solutionrelative:rainfallpredictionapp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CEB7BFD-0AC0-A309-2F35-817772D6EA8A}|RainfallPredictionApp\\RainfallPredictionApp.csproj|c:\\production_cmp\\production_cmp_sychronise_process\\backup_code\\rainfallpredictionapp\\rainfallpredictionapp\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{0CEB7BFD-0AC0-A309-2F35-817772D6EA8A}|RainfallPredictionApp\\RainfallPredictionApp.csproj|solutionrelative:rainfallpredictionapp\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CEB7BFD-0AC0-A309-2F35-817772D6EA8A}|RainfallPredictionApp\\RainfallPredictionApp.csproj|c:\\production_cmp\\production_cmp_sychronise_process\\backup_code\\rainfallpredictionapp\\rainfallpredictionapp\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0CEB7BFD-0AC0-A309-2F35-817772D6EA8A}|RainfallPredictionApp\\RainfallPredictionApp.csproj|solutionrelative:rainfallpredictionapp\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CEB7BFD-0AC0-A309-2F35-817772D6EA8A}|RainfallPredictionApp\\RainfallPredictionApp.csproj|c:\\production_cmp\\production_cmp_sychronise_process\\backup_code\\rainfallpredictionapp\\rainfallpredictionapp\\ml\\modeltrainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0CEB7BFD-0AC0-A309-2F35-817772D6EA8A}|RainfallPredictionApp\\RainfallPredictionApp.csproj|solutionrelative:rainfallpredictionapp\\ml\\modeltrainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CEB7BFD-0AC0-A309-2F35-817772D6EA8A}|RainfallPredictionApp\\RainfallPredictionApp.csproj|c:\\production_cmp\\production_cmp_sychronise_process\\backup_code\\rainfallpredictionapp\\rainfallpredictionapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0CEB7BFD-0AC0-A309-2F35-817772D6EA8A}|RainfallPredictionApp\\RainfallPredictionApp.csproj|solutionrelative:rainfallpredictionapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CEB7BFD-0AC0-A309-2F35-817772D6EA8A}|RainfallPredictionApp\\RainfallPredictionApp.csproj|c:\\production_cmp\\production_cmp_sychronise_process\\backup_code\\rainfallpredictionapp\\rainfallpredictionapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0CEB7BFD-0AC0-A309-2F35-817772D6EA8A}|RainfallPredictionApp\\RainfallPredictionApp.csproj|solutionrelative:rainfallpredictionapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CEB7BFD-0AC0-A309-2F35-817772D6EA8A}|RainfallPredictionApp\\RainfallPredictionApp.csproj|c:\\production_cmp\\production_cmp_sychronise_process\\backup_code\\rainfallpredictionapp\\rainfallpredictionapp\\services\\predictionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0CEB7BFD-0AC0-A309-2F35-817772D6EA8A}|RainfallPredictionApp\\RainfallPredictionApp.csproj|solutionrelative:rainfallpredictionapp\\services\\predictionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CEB7BFD-0AC0-A309-2F35-817772D6EA8A}|RainfallPredictionApp\\RainfallPredictionApp.csproj|c:\\production_cmp\\production_cmp_sychronise_process\\backup_code\\rainfallpredictionapp\\rainfallpredictionapp\\models\\rainfallprediction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0CEB7BFD-0AC0-A309-2F35-817772D6EA8A}|RainfallPredictionApp\\RainfallPredictionApp.csproj|solutionrelative:rainfallpredictionapp\\models\\rainfallprediction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CEB7BFD-0AC0-A309-2F35-817772D6EA8A}|RainfallPredictionApp\\RainfallPredictionApp.csproj|c:\\production_cmp\\production_cmp_sychronise_process\\backup_code\\rainfallpredictionapp\\rainfallpredictionapp\\models\\modeloutput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0CEB7BFD-0AC0-A309-2F35-817772D6EA8A}|RainfallPredictionApp\\RainfallPredictionApp.csproj|solutionrelative:rainfallpredictionapp\\models\\modeloutput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CEB7BFD-0AC0-A309-2F35-817772D6EA8A}|RainfallPredictionApp\\RainfallPredictionApp.csproj|c:\\production_cmp\\production_cmp_sychronise_process\\backup_code\\rainfallpredictionapp\\rainfallpredictionapp\\models\\modelinput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0CEB7BFD-0AC0-A309-2F35-817772D6EA8A}|RainfallPredictionApp\\RainfallPredictionApp.csproj|solutionrelative:rainfallpredictionapp\\models\\modelinput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CEB7BFD-0AC0-A309-2F35-817772D6EA8A}|RainfallPredictionApp\\RainfallPredictionApp.csproj|c:\\production_cmp\\production_cmp_sychronise_process\\backup_code\\rainfallpredictionapp\\rainfallpredictionapp\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0CEB7BFD-0AC0-A309-2F35-817772D6EA8A}|RainfallPredictionApp\\RainfallPredictionApp.csproj|solutionrelative:rainfallpredictionapp\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CEB7BFD-0AC0-A309-2F35-817772D6EA8A}|RainfallPredictionApp\\RainfallPredictionApp.csproj|c:\\production_cmp\\production_cmp_sychronise_process\\backup_code\\rainfallpredictionapp\\rainfallpredictionapp\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0CEB7BFD-0AC0-A309-2F35-817772D6EA8A}|RainfallPredictionApp\\RainfallPredictionApp.csproj|solutionrelative:rainfallpredictionapp\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CEB7BFD-0AC0-A309-2F35-817772D6EA8A}|RainfallPredictionApp\\RainfallPredictionApp.csproj|c:\\production_cmp\\production_cmp_sychronise_process\\backup_code\\rainfallpredictionapp\\rainfallpredictionapp\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0CEB7BFD-0AC0-A309-2F35-817772D6EA8A}|RainfallPredictionApp\\RainfallPredictionApp.csproj|solutionrelative:rainfallpredictionapp\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CEB7BFD-0AC0-A309-2F35-817772D6EA8A}|RainfallPredictionApp\\RainfallPredictionApp.csproj|c:\\production_cmp\\production_cmp_sychronise_process\\backup_code\\rainfallpredictionapp\\rainfallpredictionapp\\rainfallpredictionapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{0CEB7BFD-0AC0-A309-2F35-817772D6EA8A}|RainfallPredictionApp\\RainfallPredictionApp.csproj|solutionrelative:rainfallpredictionapp\\rainfallpredictionapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\RainfallPredictionApp\\RainfallPredictionApp\\Program.cs",
+              "RelativeDocumentMoniker": "RainfallPredictionApp\\Program.cs",
+              "ToolTip": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\RainfallPredictionApp\\RainfallPredictionApp\\Program.cs",
+              "RelativeToolTip": "RainfallPredictionApp\\Program.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAAAAoAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T17:07:59.153Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\RainfallPredictionApp\\RainfallPredictionApp\\appsettings.json",
+              "RelativeDocumentMoniker": "RainfallPredictionApp\\appsettings.json",
+              "ToolTip": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\RainfallPredictionApp\\RainfallPredictionApp\\appsettings.json",
+              "RelativeToolTip": "RainfallPredictionApp\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-15T17:10:01.476Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ModelTrainer.cs",
+              "DocumentMoniker": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\RainfallPredictionApp\\RainfallPredictionApp\\ML\\ModelTrainer.cs",
+              "RelativeDocumentMoniker": "RainfallPredictionApp\\ML\\ModelTrainer.cs",
+              "ToolTip": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\RainfallPredictionApp\\RainfallPredictionApp\\ML\\ModelTrainer.cs",
+              "RelativeToolTip": "RainfallPredictionApp\\ML\\ModelTrainer.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T17:02:43.148Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\RainfallPredictionApp\\RainfallPredictionApp\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "RainfallPredictionApp\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\RainfallPredictionApp\\RainfallPredictionApp\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "RainfallPredictionApp\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T17:07:32.5Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\RainfallPredictionApp\\RainfallPredictionApp\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "RainfallPredictionApp\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\RainfallPredictionApp\\RainfallPredictionApp\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "RainfallPredictionApp\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAEcEAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-04-15T17:15:35.453Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\RainfallPredictionApp\\RainfallPredictionApp\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "RainfallPredictionApp\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\RainfallPredictionApp\\RainfallPredictionApp\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "RainfallPredictionApp\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T17:13:12.758Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\RainfallPredictionApp\\RainfallPredictionApp\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "RainfallPredictionApp\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\RainfallPredictionApp\\RainfallPredictionApp\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "RainfallPredictionApp\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAA4BAAAAAAAAAAAAAJ4BAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-15T17:13:29.652Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PredictionService.cs",
+              "DocumentMoniker": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\RainfallPredictionApp\\RainfallPredictionApp\\Services\\PredictionService.cs",
+              "RelativeDocumentMoniker": "RainfallPredictionApp\\Services\\PredictionService.cs",
+              "ToolTip": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\RainfallPredictionApp\\RainfallPredictionApp\\Services\\PredictionService.cs",
+              "RelativeToolTip": "RainfallPredictionApp\\Services\\PredictionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T17:06:34.15Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RainfallPrediction.cs",
+              "DocumentMoniker": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\RainfallPredictionApp\\RainfallPredictionApp\\Models\\RainfallPrediction.cs",
+              "RelativeDocumentMoniker": "RainfallPredictionApp\\Models\\RainfallPrediction.cs",
+              "ToolTip": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\RainfallPredictionApp\\RainfallPredictionApp\\Models\\RainfallPrediction.cs",
+              "RelativeToolTip": "RainfallPredictionApp\\Models\\RainfallPrediction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T17:07:07.406Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ModelOutput.cs",
+              "DocumentMoniker": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\RainfallPredictionApp\\RainfallPredictionApp\\Models\\ModelOutput.cs",
+              "RelativeDocumentMoniker": "RainfallPredictionApp\\Models\\ModelOutput.cs",
+              "ToolTip": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\RainfallPredictionApp\\RainfallPredictionApp\\Models\\ModelOutput.cs",
+              "RelativeToolTip": "RainfallPredictionApp\\Models\\ModelOutput.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T17:02:01.135Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ModelInput.cs",
+              "DocumentMoniker": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\RainfallPredictionApp\\RainfallPredictionApp\\Models\\ModelInput.cs",
+              "RelativeDocumentMoniker": "RainfallPredictionApp\\Models\\ModelInput.cs",
+              "ToolTip": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\RainfallPredictionApp\\RainfallPredictionApp\\Models\\ModelInput.cs",
+              "RelativeToolTip": "RainfallPredictionApp\\Models\\ModelInput.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T17:01:37.794Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\RainfallPredictionApp\\RainfallPredictionApp\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "RainfallPredictionApp\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\RainfallPredictionApp\\RainfallPredictionApp\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "RainfallPredictionApp\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T17:14:21.82Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\RainfallPredictionApp\\RainfallPredictionApp\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "RainfallPredictionApp\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\RainfallPredictionApp\\RainfallPredictionApp\\Properties\\launchSettings.json",
+              "RelativeToolTip": "RainfallPredictionApp\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-15T17:59:00.676Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\RainfallPredictionApp\\RainfallPredictionApp\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "RainfallPredictionApp\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\RainfallPredictionApp\\RainfallPredictionApp\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "RainfallPredictionApp\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-15T17:14:25.785Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "RainfallPredictionApp.csproj",
+              "DocumentMoniker": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\RainfallPredictionApp\\RainfallPredictionApp\\RainfallPredictionApp.csproj",
+              "RelativeDocumentMoniker": "RainfallPredictionApp\\RainfallPredictionApp.csproj",
+              "ToolTip": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\RainfallPredictionApp\\RainfallPredictionApp\\RainfallPredictionApp.csproj",
+              "RelativeToolTip": "RainfallPredictionApp\\RainfallPredictionApp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-15T17:02:19.091Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

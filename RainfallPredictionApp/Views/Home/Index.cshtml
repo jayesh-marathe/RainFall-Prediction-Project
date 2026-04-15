@@ -1,0 +1,415 @@
+@{
+    ViewData["Title"] = "Rainfall Prediction — AI Weather Intelligence";
+}
+
+<section class="hero-section" aria-labelledby="heroTitle">
+    <div class="hero-content">
+        <div class="hero-badge" role="status">
+            <span class="badge-pulse" aria-hidden="true"></span>
+            <span>ML.NET FastTree Regressor — Live</span>
+        </div>
+        <h1 id="heroTitle">
+            Predict <span class="gradient-text">Rainfall</span><br />with AI Intelligence
+        </h1>
+        <p class="hero-sub">
+            Enter real-time atmospheric conditions and get an instant,
+            ML-powered rainfall forecast — trained on 200+ historical weather records.
+        </p>
+        <div class="hero-stats" aria-label="Model statistics">
+            <div class="hstat">
+                <span class="hstat-val">FastTree</span>
+                <span class="hstat-label">Algorithm</span>
+            </div>
+            <div class="hstat-sep" aria-hidden="true"></div>
+            <div class="hstat">
+                <span class="hstat-val">200+</span>
+                <span class="hstat-label">Training Rows</span>
+            </div>
+            <div class="hstat-sep" aria-hidden="true"></div>
+            <div class="hstat">
+                <span class="hstat-val">4</span>
+                <span class="hstat-label">Features</span>
+            </div>
+            <div class="hstat-sep" aria-hidden="true"></div>
+            <div class="hstat">
+                <span class="hstat-val">mm</span>
+                <span class="hstat-label">Output Unit</span>
+            </div>
+        </div>
+    </div>
+    <div class="hero-visual" aria-hidden="true">
+        <div class="weather-orb">
+            <svg class="orb-ring" viewBox="0 0 200 200">
+                <circle cx="100" cy="100" r="90" stroke="rgba(59,130,246,0.15)" stroke-width="1.5" fill="none" stroke-dasharray="6 4"/>
+                <circle cx="100" cy="100" r="70" stroke="rgba(6,182,212,0.10)" stroke-width="1" fill="none" stroke-dasharray="3 6"/>
+            </svg>
+            <div class="cloud-wrap">
+                <svg class="cloud-svg" viewBox="0 0 80 50" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="cloudGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#3b82f6;stop-opacity:0.9"/>
+                            <stop offset="100%" style="stop-color:#06b6d4;stop-opacity:0.7"/>
+                        </linearGradient>
+                    </defs>
+                    <ellipse cx="30" cy="30" rx="28" ry="18" fill="url(#cloudGrad)" opacity="0.85"/>
+                    <ellipse cx="50" cy="30" rx="24" ry="16" fill="url(#cloudGrad)" opacity="0.85"/>
+                    <ellipse cx="38" cy="20" rx="16" ry="14" fill="url(#cloudGrad)"/>
+                </svg>
+                <div class="rain-wrap">
+                    <span></span><span></span><span></span>
+                    <span></span><span></span><span></span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="main-grid">
+
+    <div class="card input-card" id="inputPanel">
+        <div class="card-header">
+            <div class="card-icon blue-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"/>
+                </svg>
+            </div>
+            <div>
+                <h2>Atmospheric Inputs</h2>
+                <p>Enter current weather conditions below</p>
+            </div>
+        </div>
+
+        <form method="post" asp-action="Predict" id="predictForm" novalidate aria-label="Rainfall prediction form">
+
+            <div class="form-field" id="fieldTemperature">
+                <label for="temperature" class="field-label">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"/></svg>
+                    Temperature (°C)
+                </label>
+                <div class="input-wrap">
+                    <input class="field-input" type="number" step="0.1"
+                           id="temperature" name="Temperature"
+                           placeholder="e.g. 28"
+                           aria-describedby="tempHint"
+                           required value="@ViewBag.Temperature" />
+                    <span class="input-unit" aria-hidden="true">°C</span>
+                </div>
+                <span class="field-hint" id="tempHint">Typical range: −10 to 50 °C</span>
+            </div>
+
+            <div class="form-field" id="fieldHumidity">
+                <label for="humidity" class="field-label">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+                    Humidity (%)
+                </label>
+                <div class="input-wrap">
+                    <input class="field-input" type="number" step="0.1"
+                           id="humidity" name="Humidity"
+                           placeholder="e.g. 75"
+                           min="0" max="100"
+                           aria-describedby="humHint"
+                           required value="@ViewBag.Humidity" />
+                    <span class="input-unit" aria-hidden="true">%</span>
+                </div>
+                <span class="field-hint" id="humHint">0 % (dry) to 100 % (saturated)</span>
+            </div>
+
+            <div class="form-field" id="fieldWindSpeed">
+                <label for="windspeed" class="field-label">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M9.59 4.59A2 2 0 1 1 11 8H2m10.59 11.41A2 2 0 1 0 14 16H2m15.73-8.27A2.5 2.5 0 1 1 19.5 12H2"/></svg>
+                    Wind Speed (km/h)
+                </label>
+                <div class="input-wrap">
+                    <input class="field-input" type="number" step="0.1"
+                           id="windspeed" name="WindSpeed"
+                           placeholder="e.g. 12"
+                           aria-describedby="windHint"
+                           required value="@ViewBag.WindSpeed" />
+                    <span class="input-unit" aria-hidden="true">km/h</span>
+                </div>
+                <span class="field-hint" id="windHint">Average surface wind speed</span>
+            </div>
+
+            <div class="form-field" id="fieldPressure">
+                <label for="pressure" class="field-label">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                    Atmospheric Pressure (hPa)
+                </label>
+                <div class="input-wrap">
+                    <input class="field-input" type="number" step="0.1"
+                           id="pressure" name="Pressure"
+                           placeholder="e.g. 1008"
+                           aria-describedby="presHint"
+                           required value="@ViewBag.Pressure" />
+                    <span class="input-unit" aria-hidden="true">hPa</span>
+                </div>
+                <span class="field-hint" id="presHint">Sea-level pressure, typically 980 – 1040 hPa</span>
+            </div>
+
+            <button type="submit" class="btn-predict" id="predictBtn" aria-label="Generate rainfall prediction">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+                </svg>
+                <span>Generate Prediction</span>
+                <div class="btn-glow" aria-hidden="true"></div>
+            </button>
+        </form>
+    </div>
+
+    <div class="result-column" id="resultPanel">
+        @if (ViewBag.Result != null)
+        {
+            double rain = (double)ViewBag.Result;
+            string catKey   = rain < 50  ? "light"    : (rain < 120 ? "moderate" : (rain < 200 ? "heavy" : "extreme"));
+            string catLabel  = rain < 50  ? "Light"   : (rain < 120 ? "Moderate" : (rain < 200 ? "Heavy" : "Extreme"));
+            string catEmoji  = rain < 50  ? "☀️"      : (rain < 120 ? "🌦️"      : (rain < 200 ? "🌧️"   : "⛈️"));
+            string catDesc   = rain < 50  ? "Minimal risk — pleasant conditions expected."
+                             : rain < 120 ? "Moderate rainfall — carry an umbrella."
+                             : rain < 200 ? "Heavy rain expected — take precautions."
+                             :              "Extreme precipitation — stay indoors!";
+            double barPct    = Math.Min(100, rain / 2.5);
+
+            <div class="result-card cat-@catKey" id="resultCard" role="region" aria-label="Prediction result" aria-live="polite">
+                <div class="result-shine" aria-hidden="true"></div>
+
+                <div class="result-top">
+                    <span class="result-eyebrow">ML Prediction Result</span>
+                    <span class="cat-badge badge-@catKey" role="status">
+                        <span aria-hidden="true">@catEmoji</span> @catLabel Rainfall
+                    </span>
+                </div>
+
+                <div class="result-display" aria-label="@rain millimetres of rainfall predicted">
+                    <span class="result-number" id="resultVal">@rain</span>
+                    <span class="result-mm">mm</span>
+                </div>
+                <p class="cat-desc">@catDesc</p>
+
+                <div class="intensity-bar">
+                    <div class="intensity-label">
+                        <span>Intensity</span>
+                        <span class="intensity-pct">@Math.Round(barPct, 0)%</span>
+                    </div>
+                    <div class="bar-track" role="progressbar" aria-valuenow="@barPct" aria-valuemin="0" aria-valuemax="100" aria-label="Rainfall intensity @barPct percent">
+                        <div class="bar-fill bar-@catKey" id="rainfallBar" style="width:0%"></div>
+                    </div>
+                    <div class="bar-scale" aria-hidden="true">
+                        <span>0</span><span>62.5</span><span>125</span><span>187.5</span><span>250+</span>
+                    </div>
+                </div>
+
+                <div class="input-echo" aria-label="Input values used for prediction">
+                    <div class="echo-item">
+                        <span class="echo-icon" aria-hidden="true">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"/></svg>
+                        </span>
+                        <div>
+                            <div class="echo-label">Temperature</div>
+                            <div class="echo-value">@ViewBag.Temperature °C</div>
+                        </div>
+                    </div>
+                    <div class="echo-item">
+                        <span class="echo-icon" aria-hidden="true">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+                        </span>
+                        <div>
+                            <div class="echo-label">Humidity</div>
+                            <div class="echo-value">@ViewBag.Humidity %</div>
+                        </div>
+                    </div>
+                    <div class="echo-item">
+                        <span class="echo-icon" aria-hidden="true">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M9.59 4.59A2 2 0 1 1 11 8H2m10.59 11.41A2 2 0 1 0 14 16H2m15.73-8.27A2.5 2.5 0 1 1 19.5 12H2"/></svg>
+                        </span>
+                        <div>
+                            <div class="echo-label">Wind Speed</div>
+                            <div class="echo-value">@ViewBag.WindSpeed km/h</div>
+                        </div>
+                    </div>
+                    <div class="echo-item">
+                        <span class="echo-icon" aria-hidden="true">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                        </span>
+                        <div>
+                            <div class="echo-label">Pressure</div>
+                            <div class="echo-value">@ViewBag.Pressure hPa</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <script>
+                window.addEventListener('load', function () {
+                    setTimeout(function () {
+                        var bar = document.getElementById('rainfallBar');
+                        if (bar) bar.style.width = '@barPct.ToString("F1")%';
+                        var num = document.getElementById('resultVal');
+                        if (num) animateNumber(num, 0, @rain, 900);
+                    }, 200);
+                });
+                function animateNumber(el, from, to, dur) {
+                    var start = null;
+                    function step(ts) {
+                        if (!start) start = ts;
+                        var p = Math.min((ts - start) / dur, 1);
+                        var ease = 1 - Math.pow(1 - p, 3);
+                        el.textContent = (from + (to - from) * ease).toFixed(2);
+                        if (p < 1) requestAnimationFrame(step);
+                    }
+                    requestAnimationFrame(step);
+                }
+            </script>
+        }
+        else
+        {
+            <div class="placeholder-card" id="placeholderCard" aria-label="Awaiting prediction">
+                <div class="ph-anim" aria-hidden="true">
+                    <div class="ph-cloud">
+                        <svg viewBox="0 0 80 50" xmlns="http://www.w3.org/2000/svg" width="90" height="56">
+                            <defs>
+                                <linearGradient id="phGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#3b82f6;stop-opacity:0.5"/>
+                                    <stop offset="100%" style="stop-color:#06b6d4;stop-opacity:0.35"/>
+                                </linearGradient>
+                            </defs>
+                            <ellipse cx="30" cy="30" rx="28" ry="18" fill="url(#phGrad)"/>
+                            <ellipse cx="50" cy="30" rx="24" ry="16" fill="url(#phGrad)"/>
+                            <ellipse cx="38" cy="20" rx="16" ry="14" fill="url(#phGrad)"/>
+                        </svg>
+                    </div>
+                </div>
+                <h2 class="ph-title">Awaiting Prediction</h2>
+                <p class="ph-desc">
+                    Fill in the atmospheric conditions on the left and click
+                    <strong>Generate Prediction</strong> to see the AI forecast here.
+                </p>
+
+                <div class="feature-pills">
+                    <span class="fpill blue">🤖 ML.NET FastTree</span>
+                    <span class="fpill cyan">🗄️ SQLite Storage</span>
+                    <span class="fpill purple">⚡ ASP.NET Core 8</span>
+                </div>
+
+                <div class="how-steps">
+                    <div class="step">
+                        <div class="step-n">1</div>
+                        <span>Enter temperature, humidity, wind &amp; pressure</span>
+                    </div>
+                    <div class="step">
+                        <div class="step-n">2</div>
+                        <span>Click <strong>Generate Prediction</strong></span>
+                    </div>
+                    <div class="step">
+                        <div class="step-n">3</div>
+                        <span>View your AI-powered rainfall forecast</span>
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+</div>
+
+<section class="history-section" aria-labelledby="historyTitle">
+    <div class="section-head">
+        <div class="card-icon purple-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                <polyline points="14 2 14 8 20 8"/>
+                <line x1="16" y1="13" x2="8" y2="13"/>
+                <line x1="16" y1="17" x2="8" y2="17"/>
+                <polyline points="10 9 9 9 8 9"/>
+            </svg>
+        </div>
+        <div>
+            <h2 id="historyTitle">Recent Predictions</h2>
+            <p>Last 10 predictions stored in SQLite database</p>
+        </div>
+    </div>
+
+    @if (ViewBag.History != null && ((IEnumerable<RainfallPredictionApp.Models.RainfallPrediction>)ViewBag.History).Any())
+    {
+        <div class="table-wrap" role="region" aria-label="Prediction history table">
+            <table aria-label="Recent rainfall predictions">
+                <thead>
+                    <tr>
+                        <th scope="col">#</th>
+                        <th scope="col">
+                            <span class="th-inner">
+                                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"/></svg>
+                                Temp (°C)
+                            </span>
+                        </th>
+                        <th scope="col">
+                            <span class="th-inner">
+                                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+                                Humidity (%)
+                            </span>
+                        </th>
+                        <th scope="col">
+                            <span class="th-inner">
+                                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M9.59 4.59A2 2 0 1 1 11 8H2"/></svg>
+                                Wind (km/h)
+                            </span>
+                        </th>
+                        <th scope="col">
+                            <span class="th-inner">
+                                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><circle cx="12" cy="12" r="10"/></svg>
+                                Pressure (hPa)
+                            </span>
+                        </th>
+                        <th scope="col">
+                            <span class="th-inner">
+                                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 17.58A5 5 0 0 0 18 8h-1.26A8 8 0 1 0 4 16.25"/><line x1="8" y1="16" x2="8" y2="21"/><line x1="12" y1="19" x2="12" y2="21"/><line x1="16" y1="16" x2="16" y2="21"/></svg>
+                                Rainfall (mm)
+                            </span>
+                        </th>
+                        <th scope="col">
+                            <span class="th-inner">
+                                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                                Time
+                            </span>
+                        </th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @{
+                        int rowNum = 1;
+                        var predictions = (IEnumerable<RainfallPredictionApp.Models.RainfallPrediction>)ViewBag.History;
+                    }
+                    @foreach (var item in predictions)
+                    {
+                        double itemRain = Math.Round(item.PredictedRainfall, 1);
+                        string rowKey = itemRain < 50 ? "light" : (itemRain < 120 ? "moderate" : (itemRain < 200 ? "heavy" : "extreme"));
+                        <tr class="row-@rowKey">
+                            <td class="td-num" aria-label="Row @rowNum">@rowNum</td>
+                            <td>@item.Temperature</td>
+                            <td>@item.Humidity</td>
+                            <td>@item.WindSpeed</td>
+                            <td>@item.Pressure</td>
+                            <td class="td-rain" aria-label="@itemRain millimetres">
+                                <span class="rain-chip chip-@rowKey">@itemRain mm</span>
+                            </td>
+                            <td class="td-time">@item.CreatedAt.ToString("dd/MM HH:mm")</td>
+                        </tr>
+                        rowNum++;
+                    }
+                </tbody>
+            </table>
+        </div>
+    }
+    else
+    {
+        <div class="empty-state" role="status" aria-live="polite">
+            <div class="empty-icon" aria-hidden="true">
+                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20 17.58A5 5 0 0 0 18 8h-1.26A8 8 0 1 0 4 16.25"/>
+                    <line x1="8" y1="16" x2="8" y2="21"/>
+                    <line x1="12" y1="19" x2="12" y2="21"/>
+                    <line x1="16" y1="16" x2="16" y2="21"/>
+                </svg>
+            </div>
+            <h3>No Predictions Yet</h3>
+            <p>Make your first prediction above to see history here.</p>
+        </div>
+    }
+</section>

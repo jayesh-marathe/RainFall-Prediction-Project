@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="AI-powered rainfall prediction using ML.NET FastTree regression. Enter atmospheric conditions to forecast rainfall instantly." />
+    <meta name="theme-color" content="#060b18" />
+    <title>@ViewData["Title"] — RainfallPredict AI</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+</head>
+<body>
+    <div class="bg-canvas" aria-hidden="true">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+        <div class="grid-overlay"></div>
+    </div>
+
+    <header>
+        <nav class="navbar" role="navigation" aria-label="Main navigation">
+            <div class="nav-container">
+                <a class="nav-brand" asp-area="" asp-controller="Home" asp-action="Index" aria-label="RainfallPredict AI Home">
+                    <div class="brand-icon" aria-hidden="true">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M20 17.58A5 5 0 0 0 18 8h-1.26A8 8 0 1 0 4 16.25"/>
+                            <line x1="8" y1="16" x2="8" y2="21"/>
+                            <line x1="12" y1="19" x2="12" y2="21"/>
+                            <line x1="16" y1="16" x2="16" y2="21"/>
+                        </svg>
+                    </div>
+                    <span class="brand-name">RainfallPredict <em class="brand-ai">AI</em></span>
+                </a>
+
+                <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Toggle navigation">
+                    <span></span><span></span><span></span>
+                </button>
+
+                <div class="nav-menu" id="navMenu">
+                    <a class="nav-link @(ViewContext.RouteData.Values["action"]?.ToString() == "Index" ? "active" : "")"
+                       asp-area="" asp-controller="Home" asp-action="Index" id="navHome">
+                        <svg class="nav-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path></svg>
+                        Home
+                    </a>
+                    <a class="nav-link @(ViewContext.RouteData.Values["action"]?.ToString() == "Privacy" ? "active" : "")"
+                       asp-area="" asp-controller="Home" asp-action="Privacy" id="navPrivacy">
+                        <svg class="nav-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                        Privacy
+                    </a>
+                    <div class="nav-pill" aria-label="Powered by ML.NET FastTree">
+                        <span class="pill-dot" aria-hidden="true"></span> ML.NET FastTree
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main role="main">
+        @RenderBody()
+    </main>
+
+    <footer role="contentinfo">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M20 17.58A5 5 0 0 0 18 8h-1.26A8 8 0 1 0 4 16.25"/>
+                    <line x1="8" y1="16" x2="8" y2="21"/>
+                    <line x1="12" y1="19" x2="12" y2="21"/>
+                    <line x1="16" y1="16" x2="16" y2="21"/>
+                </svg>
+                <span>RainfallPredict AI</span>
+            </div>
+            <span class="footer-copy">© 2026 · Powered by <strong>ML.NET FastTree</strong> &amp; <strong>ASP.NET Core 8</strong></span>
+            <a asp-area="" asp-controller="Home" asp-action="Privacy" class="footer-link" id="footerPrivacy">Privacy Policy</a>
+        </div>
+    </footer>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    <script>
+        const navToggle = document.getElementById('navToggle');
+        const navMenu = document.getElementById('navMenu');
+        if (navToggle && navMenu) {
+            navToggle.addEventListener('click', function () {
+                const open = navMenu.classList.toggle('open');
+                navToggle.setAttribute('aria-expanded', open);
+            });
+        }
+    </script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>
